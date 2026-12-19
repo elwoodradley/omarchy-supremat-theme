@@ -12,10 +12,12 @@ omarchy theme install https://github.com/elwoodradley/omarchy-supremat-theme
 
 ## Wallpapers
 
-Four AI-generated compositions formatted for 3840 × 2160 displays.
-
 | Eclipse | Flight |
 | --- | --- |
 | ![Eclipse](backgrounds/1-eclipse.jpg) | ![Flight](backgrounds/2-flight.jpg) |
 | **Tension** | **Dynamic** |
 | ![Tension](backgrounds/3-tension.jpg) | ![Dynamic](backgrounds/4-dynamic.jpg) |
+
+## Artwork
+
+Four original compositions created with AI and formatted for 3840 × 2160 displays.
