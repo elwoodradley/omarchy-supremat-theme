@@ -1,6 +1,6 @@
 # Supremat
 
-A dark [Omarchy](https://omarchy.org/) theme inspired by Suprematism and the pigments of 1915. Vermilion marks the active window, with bone-white text on a carbon ground.
+Take away the horizon and a rectangle can feel like it’s moving. That sense of weightlessness is what drew me to Suprematism. In *Eclipse*, the oxblood wedge cuts across the ivory disk and narrows to a point, drawing the eye across the whole desktop. The [Omarchy](https://omarchy.org/) palette borrows its carbon black and vermilion from the same print.
 
 ![Supremat with Eclipse, Neovim and the terminal palette](preview.png)
 
